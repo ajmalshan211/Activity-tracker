@@ -1,0 +1,18 @@
+# Personal activity data - never commit this
+activity_log.db
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (if you add one later)
+venv/
+env/
+
+# uiautomation library log file
+@AutomationLog.txt
